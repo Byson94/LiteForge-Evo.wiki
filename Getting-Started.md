@@ -1,7 +1,7 @@
 ### Getting Started with LiteForge-Evo
 ***
 
-Welcome to LiteForge-Evo! This guide will help you set up your development environment and start creating your first game with our lightweight game engine.
+This guide will help you set up your development environment and start creating your first game with our lightweight game engine.
 
 ### 1. Installation
 
