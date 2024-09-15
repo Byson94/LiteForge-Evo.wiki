@@ -13,7 +13,7 @@ Welcome! This guide will help you set up your development environment and start 
 
 **Download and Setup**
 
-Currently the engine is under development, so the downloading of the engine is not practical and is currently limited to the web.
+[Check out this page](https://github.com/Byson94/LiteForge-Evo/releases) and download the latest stable release or use [this link](https://byson94.github.io/LiteForge-Evo/) to directly run it in your web browser.
 
 ### 2. Creating Your First Project
 
@@ -21,7 +21,7 @@ Currently the engine is under development, so the downloading of the engine is n
 
 **_Open LiteForge-Evo:_**
 
-Launch LiteForge-Evo in your web browser by going [to this page.](https://byson94.github.io/LiteForge-Evo/).
+Launch LiteForge-Evo in your web browser through [this link](https://byson94.github.io/LiteForge-Evo/) or using the file you downloaded.
 
 **Create a New Project:**
 
