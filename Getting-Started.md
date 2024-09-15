@@ -8,7 +8,7 @@ Welcome to LiteForge-Evo! This guide will help you set up your development envir
 **Requirements**
 Before you start, make sure you have the following:
 
-A modern web browser: LiteForge-Evo works best with recent versions of Chrome, Firefox, or Edge.
+- A modern web browser: LiteForge-Evo works best with recent versions of Chrome, Firefox, or Edge.
 
 **Download and Setup**
 Currently the engine is under development, so the downloading of the engine is not practical and is currently limited to the web.
@@ -19,7 +19,8 @@ Currently the engine is under development, so the downloading of the engine is n
 _Open LiteForge-Evo:_
 
 Launch LiteForge-Evo in your web browser by going [to this page.](https://byson94.github.io/LiteForge-Evo/).
-Create a New Project:
+
+**Create a New Project:**
 
 Click on the “New Project” button in the main menu. You can see it after you click create in the side menu bar.
 Now you should have entered into the engine.
@@ -65,17 +66,18 @@ As told above, just click the “Preview” button to execute your codes and tes
 Click on the “Scene Editor” button on the top banner. Click the circle button on the right end of the banner that just appeared.
 Use the “NewSprite” button to add images to your project. Currently the engine is only supported with image assets only. For an animated sprite, you can use a .gif.
  
-Manage Assets:
+**Manage Assets:**
 
-Drag assets from the Asset Manager to the canvas to use them in your game.
-Organize and rename assets as needed.
-6. Saving and Exporting
-Save Your Project:
+After you have imported your asset, it would automatically get created on the canvas below and on the object panel there should be a rectangular panel that represent your object.
 
-Click on the “Save” button in the top menu to save your progress.
-Export Your Game:
+If you want to remove the assets you just added, you can click the red "X" mark on the right end of the rectangle representing your object.
 
-Use the “Export” option to generate HTML files or packages for distribution.
-Choose the export format and follow the prompts to complete the process.
-7. Getting Help
-If you encounter any issues or have questions, check out our [FAQ](https://github.com/Byson94/LiteForge-Evo/wiki/_new#) and [Troubleshooting Guide](https://github.com/Byson94/LiteForge-Evo/wiki/_new#). For further assistance, you can reach out to the community via our [Forums](https://github.com/Byson94/LiteForge-Evo/wiki/_new#) or contact us directly at support@liteforge-evo.com.
+### 6. Saving and Exporting
+
+**Save Your Project:**
+
+Click on the button with 3 lines on the left end of the top banner. Now click on the “Export” button and then click on “Export To PC” button to download the game you just created. You would download a .LFE file.
+
+### Export Your Game To HTML:
+
+Follow the same steps as saving your game but instead of clicking “Export To PC”, click “Export As HTML” option to generate HTML files for distribution. You would download the HTML files as a .zip file.
