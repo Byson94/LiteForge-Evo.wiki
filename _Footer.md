@@ -1,1 +1,1 @@
-LiteForge-Evo (2024)
+LiteForge-Evo (2024) MIT LICENSED
