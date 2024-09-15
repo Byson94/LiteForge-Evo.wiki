@@ -6,17 +6,20 @@ Welcome! This guide will help you set up your development environment and start 
 ### 1. Installation
 
 **Requirements**
-Before you start, make sure you have the following:
+
+**_Before you start, make sure you have the following:_**
 
 - A modern web browser: LiteForge-Evo works best with recent versions of Chrome, Firefox, or Edge.
 
 **Download and Setup**
+
 Currently the engine is under development, so the downloading of the engine is not practical and is currently limited to the web.
 
 ### 2. Creating Your First Project
 
 **Starting a New Project**
-_Open LiteForge-Evo:_
+
+**_Open LiteForge-Evo:_**
 
 Launch LiteForge-Evo in your web browser by going [to this page.](https://byson94.github.io/LiteForge-Evo/).
 
