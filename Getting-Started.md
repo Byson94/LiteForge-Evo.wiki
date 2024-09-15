@@ -81,6 +81,6 @@ If you want to remove the assets you just added, you can click the red "X" mark 
 
 Click on the button with 3 lines on the left end of the top banner. Now click on the “Export” button and then click on “Export To PC” button to download the game you just created. You would download a .LFE file.
 
-### Export Your Game To HTML:
+**Export Your Game To HTML:**
 
 Follow the same steps as saving your game but instead of clicking “Export To PC”, click “Export As HTML” option to generate HTML files for distribution. You would download the HTML files as a .zip file.
