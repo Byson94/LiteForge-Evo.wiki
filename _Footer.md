@@ -1,0 +1,1 @@
+[GO TO NEXT PAGE!](https://github.com/Byson94/LiteForge-Evo/wiki/Getting-Started)
