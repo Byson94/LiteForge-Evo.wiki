@@ -63,6 +63,10 @@ if (objectsCollidedTogether('player', 'enemy')) {
 
 **Explanation:**
 
+_**Function Call:**_ objectsCollidedTogether('player', 'enemy') checks whether the objects with IDs 'player' and 'enemy' are currently colliding based on their registered collision shapes.
+
+_**Return Value:**_ The function returns true if the two objects are colliding, otherwise false. You can use this result to trigger game logic, such as responding to collisions.
+
 **Function Call:**
 
 objectsCollidedTogether('player', 'enemy') checks whether the objects with IDs 'player' and 'enemy' are currently colliding based on their registered collision shapes.
