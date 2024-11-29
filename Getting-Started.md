@@ -58,6 +58,11 @@ Write Your Code:
 Use the built-in editor to write and edit your JavaScript code. 
 Click the “preview” button to test your JavaScript code.
 
+LiteForge-Evo now features a dedicated API to simplify game interactions with concise and efficient code.  
+
+Explore the **LFJS documentation** for detailed guidance and examples:  
+[**LFJS Documentation**](https://github.com/Byson94/LiteForge-Evo/blob/main/LFJS.md)
+
 **Running Your Code:**
 
 As told above, just click the “Preview” button to execute your codes and test your game.
