@@ -50,7 +50,7 @@ Click the “Preview” button to test your visual script and see how it affects
 
 ### 4. Scripting with JavaScript
 
-**Open the JavaScript Editor:**
+#### **Open the JavaScript Editor:**
 
 Navigate to the “JavaScript” button on the top banner.
 Write Your Code:
@@ -58,8 +58,7 @@ Write Your Code:
 Use the built-in editor to write and edit your JavaScript code. 
 Click the “preview” button to test your JavaScript code.
 
-LiteForge-Evo now features a dedicated API to simplify game interactions with concise and efficient code.  
-
+#### **LiteForge-Evo now features a dedicated API to simplify game interactions with concise and efficient code.**
 Explore the **LFJS documentation** for detailed guidance and examples:  
 [**LFJS Documentation**](https://github.com/Byson94/LiteForge-Evo/blob/main/LFJS.md)
 
